@@ -2,6 +2,11 @@
 
 Django REST Framework API for the 5×5 GridFlow Warehouse Management System.
 
+- **API Repository**: https://github.com/Patelhetu-177/warehouse-api
+- **UI Repository**: https://github.com/Patelhetu-177/warehouse-ui
+- **Hosted API (Vercel)**: https://warehouse-api-beige.vercel.app
+- **Hosted UI (Vercel)**: https://warehouse-ui-green.vercel.app
+
 ## Supported Python Version
 
 - **Python 3.10+** (verified on Python 3.10.0)
