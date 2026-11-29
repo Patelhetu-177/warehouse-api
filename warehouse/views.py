@@ -29,6 +29,27 @@ User = get_user_model()
 TOTAL_STORAGE_LOCATIONS = 24
 
 
+def api_root(request):
+    """Unauthenticated root endpoint for human inspection and readiness checks."""
+    return JsonResponse(
+        {
+            "service": "GridFlow WMS API",
+            "status": "ok",
+            "health": "/health/",
+            "endpoints": {
+                "login": "/api/auth/login/",
+                "me": "/api/auth/me/",
+                "warehouse_map": "/api/warehouse/map/",
+                "load": "/api/warehouse/load/",
+                "unload": "/api/warehouse/unload/",
+                "shuttle": "/api/shuttle/",
+                "auditor_dashboard": "/api/auditor/dashboard/",
+                "users": "/api/users/",
+            },
+        }
+    )
+
+
 def health_check(request):
     """Unauthenticated readiness endpoint checking DB connectivity."""
     with connection.cursor() as cursor:
